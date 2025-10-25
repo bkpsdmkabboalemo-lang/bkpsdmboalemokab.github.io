@@ -1,0 +1,179 @@
+/* 🌿 Style Modern BKPSDM Kabupaten Boalemo */
+/* ---------------------------------------- */
+
+:root {
+  --primary: #006b3f;
+  --secondary: #009e5f;
+  --light: #f8f9fa;
+  --dark: #212529;
+  --blue: #00b4ff;
+}
+
+
+
+/* BODY */
+body {
+  font-family: "Poppins", "Segoe UI", Tahoma, sans-serif;
+  background-color: var(--light);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  transition: all 0.3s ease;
+}
+
+.navbar-brand img {
+  border-radius: 50%;
+  border: 2px solid white;
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+
+
+/* 🔵 Efek Hover Biru dan Garis Bawah */
+.navbar-nav .nav-link {
+  position: relative;
+  color: #ffffff !important;
+  font-weight: 500;
+  margin-right: 10px;
+  padding-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--blue) !important;
+}
+
+/* Garis bawah animasi */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0%;
+  height: 3px;
+  background-color: var(--blue);
+  transition: all 0.3s ease;
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+/* Efek aktif dan hover */
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* Dropdown hover (agar tetap terlihat bagus) */
+.navbar .dropdown-menu {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.navbar .dropdown-item {
+  color: var(--dark);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: var(--blue);
+  color: #fff;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: linear-gradient(120deg, #006b3f, #009e5f);
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* CARD LAYANAN */
+.layanan-card {
+  background-color: #f0f0f0;
+  border-radius: 20px;
+  transition: all 0.4s ease-in-out;
+}
+.layanan-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.icon-wrapper {
+  width: 120px;
+  height: 120px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.layanan-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.layanan-card:hover .layanan-icon {
+  transform: scale(1.1);
+}
+/* 🌙 FOOTER STYLE BKPSDM */
+footer {
+  background: linear-gradient(180deg, #6b706e, #6b706e);
+  color: #ddd;
+  padding: 40px 0;
+  margin-top: 50px;
+}
+
+footer h5,
+footer h6 {
+  color: #ffffff; /* Warna putih */
+  font-weight: 600;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); /* opsional: biar tulisan makin jelas */
+}
+
+
+footer p,
+footer li {
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+footer a {
+  color: #9ee0b2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
+
+footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+footer .bi {
+  color: #9ee0b2;
+  transition: color 0.3s;
+}
+
+footer .bi:hover {
+  color: #ffffff;
+}
